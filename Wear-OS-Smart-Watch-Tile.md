@@ -1,7 +1,10 @@
 I made a template that shows the status of my Nissan Leaf on my Google Pixel watch through Home Assistant Template Tiles.
 
 ```
-<h3>Leaf<br> ⚡{{states("sensor.leaf_battery_level")}}%  🛣 {{states("sensor.leaf_range_ac_off")}}mi<br>🔌{{states("binary_sensor.leaf_plugged_in")}}<br>⋙ {{"{:,}".format(states("sensor.leaf_monthly_distance")|round)}}mi this month</h3>
+<h3>Leaf<br>
+⚡{{states("sensor.leaf_battery_level")}}%  🛣 {{states("sensor.leaf_range_ac_off")}}mi<br>
+🔌{{states("binary_sensor.leaf_plugged_in")}}<br>
+⋙ {{"{:,}".format(states("sensor.leaf_monthly_distance")|round)}}mi this month</h3>
 ```
 ![screenshot-2024-11-25-22-21-42](https://github.com/user-attachments/assets/c3c7b213-590e-4fb8-8703-94d3f7c2c9d8)
 

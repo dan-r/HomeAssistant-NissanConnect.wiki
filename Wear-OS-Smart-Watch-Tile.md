@@ -6,6 +6,9 @@ I made a template that shows the status of my Nissan Leaf on my Google Pixel wat
 🔌{{states("binary_sensor.leaf_plugged_in")}}<br>
 ⋙ {{"{:,}".format(states("sensor.leaf_monthly_distance")|round)}}mi this month</h3>
 ```
+
+Note - I added newlines to the above for readability.  New lines are rendered as an additional `<br>` tag in the tile, so the best results are by entering the code in a single line.  This renders like the image below.
+
 ![screenshot-2024-11-25-22-21-42](https://github.com/user-attachments/assets/c3c7b213-590e-4fb8-8703-94d3f7c2c9d8)
 
 
